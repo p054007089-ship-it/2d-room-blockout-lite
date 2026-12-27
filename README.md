@@ -1,5 +1,7 @@
 # 2D Room Blockout Lite — Greedy Rectangle Collision Merger (MIT)
 
+<p align="center"><a href="https://p054007089.itch.io/2d-room-blockout-editor"><img src="https://img.itch.zone/aW1nLzM1MDQwMTM3LmdpZg==/original/%2FiKyrI.gif" alt="2D Room Blockout & Collision Exporter preview" width="520" /></a></p>
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-brightgreen.svg)](LICENSE)
 [![Python: 3.9+ stdlib](https://img.shields.io/badge/Python-3.9%2B_zero_deps-blue.svg)](#lite-vs-pro)
 
