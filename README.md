@@ -10,12 +10,12 @@ A zero-dependency, **100% local** Python CLI that merges adjacent solid, one-way
 <p align="center">
   <strong><a href="https://p054007089.itch.io/2d-room-blockout-editor" target="_blank" rel="noopener">▶ Paint &amp; Jump-Test a Room Free on itch.io (Live WASD Playtest)</a></strong>
   &nbsp;&middot;&nbsp;
-  <a href="https://p054007089.itch.io/2d-room-blockout-editor" target="_blank" rel="noopener">Pro Studio: Multi-Room Maps + Godot 4 .tscn + Unity JSON + 6 Templates ($4.99 on itch.io)</a>
+  <a href="https://p054007089.itch.io/2d-room-blockout-editor" target="_blank" rel="noopener">Pro Studio: Multi-Room Maps + Godot 4 .tscn + Unity JSON + 6 Templates ($1.99 on itch.io)</a>
 </p>
 
 ## Lite vs. Pro
 
-| Capability | Lite (this repo, MIT) | [Pro Studio ($4.99 on itch.io)](https://p054007089.itch.io/2d-room-blockout-editor) |
+| Capability | Lite (this repo, MIT) | [Pro Studio ($1.99 on itch.io)](https://p054007089.itch.io/2d-room-blockout-editor) |
 | :--- | :---: | :---: |
 | Single-layer greedy rectangle collision merger &amp; verifier CLI + 1 sample JSON | Included | Included |
 | Browser room painter (`32×18`) + live WASD jump-test + JSON download | Free on itch.io | **Multi-room offline studio** |
